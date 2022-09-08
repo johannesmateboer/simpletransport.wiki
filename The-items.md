@@ -1,6 +1,7 @@
 SimpleTransport has the following blocks:
 
 * Conveyor-belt
+* Conveyor-up
 * Demag-conveyor
 * Detector
 * Destructor
@@ -15,6 +16,10 @@ SimpleTransport has the following blocks:
 ## Conveyor-belt
 
 This is the basic belt. Just put it on the ground and it will move items that are dropped on it. 
+
+## Conveyor-up
+
+This belt, made with a stick below the normal belt, will get your items upwards. 
 
 ## Demag-conveyor
 
